@@ -10,6 +10,7 @@ import CountersStrip from "@/components/landing/CountersStrip";
 import AudiencePanels from "@/components/landing/AudiencePanels";
 import FAQ from "@/components/landing/FAQ";
 import CursorRing from "@/components/landing/CursorRing";
+import tiranaLandscape from "@/assets/tirana-dajti.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -124,11 +125,11 @@ function Landing() {
       {/* HERO */}
       <section id="top" className="relative min-h-screen flex items-center justify-center overflow-hidden fade-up">
         <img
-          src="/__l5e/assets-v1/f503984d-25ae-46a0-9887-3b6dc985c3b6/tirana-hero.png"
-          alt="Tirana cityscape at sunset"
-          className="absolute inset-0 w-full h-full object-cover opacity-15 pointer-events-none"
+          src={tiranaLandscape}
+          alt=""
+          className="absolute inset-0 w-full h-full object-cover object-[center_40%] opacity-25 pointer-events-none"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-cream via-cream/60 to-cream pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-b from-cream/45 via-cream/20 to-cream pointer-events-none" />
         <div className="relative max-w-5xl mx-auto px-6 pt-32 pb-24 text-center">
           <div className="text-[11px] font-semibold uppercase tracking-[0.22em] text-ink-soft mb-6">Issue 01 · Tirana, 2026</div>
           <h1 className="font-serif text-6xl md:text-8xl lg:text-[8.5rem] leading-[0.92] tracking-tight text-balance">
