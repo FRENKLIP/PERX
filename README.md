@@ -115,9 +115,9 @@ Then configure the same environment variables from the Environment Variables sec
 
 ## GitHub Pages
 
-GitHub Pages is static hosting. It can publish HTML, CSS, and JavaScript, but it does not run this app's server routes or server functions. If you deploy only the static client files to GitHub Pages, features that depend on `/api/*`, server functions, SSR behavior, or server-only Supabase logic may not work.
+The [PERX homepage demo](https://frenklip.github.io/PERX/) shares the production landing page's content and styles. It runs entirely in the browser and omits the sign-in and account forms.
 
-For the full PERX app, connect the GitHub repository to a server-capable host instead of relying on GitHub Pages alone.
+GitHub Actions publishes the demo on pushes to `main`. Run `npm run build:pages` to build it locally into `.output/pages`.
 
 ## Scripts
 
